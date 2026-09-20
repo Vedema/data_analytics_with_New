@@ -209,7 +209,8 @@ body#home .socicons-list li a:hover {
 
 .fancy-card {
     border-radius: 12px;
-    overflow: hidden; /* ensures clean clipping */
+    overflow: hidden;
+    /* ensures clean clipping */
 }
 
 .card-img-top {
